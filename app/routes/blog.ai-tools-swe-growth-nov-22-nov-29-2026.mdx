@@ -1,0 +1,132 @@
+---
+meta:
+  - title: "Skill Sama, Hasil Beda — AI Tools Digest #44"
+  - name: description
+    content: "Gemini untuk frontend, migrasi ke Amp, dan benchmark yang kehabisan saldo. Rangkuman dari grup AI Tools SWE GROWTH, 22–29 Nov 2026."
+  - lang: id
+  - author: Zain Fathoni
+  - date: "2026-11-29"
+  - property: og:title
+    content: "Skill Sama, Hasil Beda — AI Tools Digest #44"
+  - property: og:description
+    content: "Gemini untuk frontend, migrasi ke Amp, dan benchmark yang kehabisan saldo. Rangkuman dari grup AI Tools SWE GROWTH, 22–29 Nov 2026."
+  - property: og:url
+    content: "https://www.zainfathoni.com/blog/ai-tools-swe-growth-nov-22-nov-29-2026"
+  - property: og:image
+    content: "https://www.zainfathoni.com/assets/blog-og-ai-tools-digest-44.png"
+  - property: og:image:width
+    content: "1200"
+  - property: og:image:height
+    content: "630"
+  - property: og:image:alt
+    content: "Skill Sama, Hasil Beda — AI Tools Digest #44"
+  - name: twitter:card
+    content: summary_large_image
+
+---
+
+import { PostHeader } from "~/components/PostHeader";
+
+export const meta = () => attributes.meta;
+
+<PostHeader {...attributes} />
+
+# Skill Sama, Hasil Beda — AI Tools Digest #44
+
+Minggu ini kita sibuk pindah ke [Amp](https://ampcode.com/), lalu tergoda [Gemini](https://gemini.google.com/) buat urusan frontend. Mas Fatih sampai membandingkan hasil dengan skill yang sama dan tetap menemukan selisih yang bikin terkesima. Baru semangat mau pakai modelnya di harness pilihan, muncul pertanyaan berikutnya: langganan yang sudah dibayar itu bisa dipakai di sana nggak?
+
+Obrolan 22–29 November ini terasa dekat sekali dengan keseharian kita: pengen hasil bagus, pengen hemat, dan kadang baru paham komponen biayanya setelah kredit kepotong. 😅
+
+## Gemini bikin pengen nyobain ulang
+
+Mas Fatih mencoba pekerjaan frontend lewat [Antigravity](https://antigravity.google/), dengan model yang ia sebut Neon. Ia membandingkannya dengan [GPT](https://openai.com/) dan [Claude](https://www.anthropic.com/claude) memakai skill yang sama. Reaksinya: “parah cakep banget, saya sampe bener bener terkesima, jauh dari AI slop”.
+
+Beberapa hari kemudian, Mas Fatih mencoba redesign prototype dengan design system yang sama. “kmarin coba redesign prototype pake design system yg sama, hasilnya kacau bagus bgt, ternyata kuncinya bukan cari skill yg bagus, tp model yg bagus 🤣”. Ini pengalaman Mas Fatih pada pekerjaannya sendiri, belum perbandingan terkontrol yang bisa kita pakai untuk menobatkan pemenang semua pekerjaan frontend.
+
+Mas Zahid ikut membahas kualitas desain UI. Mas Fajri menawarkan [GLM](https://z.ai/) dan [DeepSeek](https://www.deepseek.com/) sebagai alternatif, sambil mengingatkan bahwa dari pengalamannya hasilnya perlu beberapa kali prompt lagi. Jadi pilihan kita tetap punya kompromi: hasil awal, jumlah iterasi, dan biaya untuk sampai ke desain yang bisa dipakai.
+
+Bagian yang bikin nyesek datang sesudahnya. Mas Fatih menanyakan cara menyambungkan Google AI Pro ke Amp, lalu menyadari akses yang dilihatnya memakai API key. Saat pertanyaan itu muncul, Mas Michael belum menemukan kabar resmi dukungan langganannya di Amp. Di akhir minggu, Mas Riza Fahmi membagikan kabar integrasi Ultra di Pi; kabar itu jangan kita generalisasikan ke semua paket dan harness.
+
+Pelajaran buat saya: sebelum tambah langganan, cek dulu jalur akses pada harness yang benar-benar akan dipakai. Hasil demo yang bagus belum menjawab soal kompatibilitas akun kita.
+
+## Pindah ke Amp, lalu belajar bedanya model dan komputer
+
+Mas Naufaldi mulai mencoba Amp dan langsung menanyakan hal yang praktis: perlu CLI? Thread itu seperti chat? Orb kecil cukup buat project mobile?
+
+Jawaban saya waktu itu: “Nggak perlu, cobain pakai Amp app murni dulu aja. 😁”. Kalau nanti mentok, baru lihat kebutuhan runner dan bantuan [Amux](https://amux.zainf.dev/). Saya juga membagikan [You Don’t Need CLI](https://www.zainfathoni.com/you-dont-need-cli.html), supaya langkah awalnya nggak keburu terasa seperti proyek setup baru.
+
+Mas Iqbal memberi konteks penting untuk mobile: build Android punya kebutuhan resource sendiri, sedangkan iOS perlu lingkungan macOS. Ia menyarankan mempertimbangkan Mac sendiri sebagai runner untuk kebutuhan build mobile. Mas Dias membandingkan orb berbayar dengan server sendiri, lalu mengingatkan soal storage. Praktisnya, pilih tempat eksekusi berdasarkan kebutuhan build dan akses project, bukan cuma ukuran paket paling murah.
+
+Ada juga kebingungan soal kredit. Mas Lutfi baru sadar kredit awalnya terpakai; Mas Michael menjelaskan bahwa pemakaian model dan pemakaian orb perlu diperiksa masing-masing. Di sini istilah BYOK, model routing, runner, dan orb mulai punya konsekuensi nyata di tagihan.
+
+Antusiasmenya tetap tinggi. Mas Michael bilang, “iya mas skrg kerjaan aku migrasiin dari claude code ke amp full”. Mas Fatih dan Mas Zahid juga bercerita sudah pindah. Saya senang lihat teman-teman mencoba, tapi tetap mulai dari satu project dulu: pastikan akses model, build, dan pemakaian kreditnya bisa dipahami sebelum semua kerjaan ikut dipindahkan.
+
+## Skill frontend kok nggak kepanggil?
+
+Pertanyaan Mas Fatih berikutnya juga familiar: kenapa sudah memasang skill frontend, tapi hasilnya masih meleset?
+
+Mas Michael menanyakan apakah skill-nya sudah disebut di prompt. Mas Fatih kemudian memutuskan memperjelas skill yang ingin dipakai: “hmm oke okee brti harus lebih jelas ya skill yg dimention, pantes suka slop, makasih mas, coba saya kulik dulu”.
+
+Ada dua eksperimen berbeda di obrolan ini. Pertama, memastikan instruksi yang kita siapkan benar-benar tersedia dan dipanggil pada task tersebut. Kedua, membandingkan model pada pekerjaan yang sama, seperti percobaan frontend Mas Fatih tadi. Kalau dua-duanya diubah sekaligus, kita bakal susah tahu perbaikan hasilnya datang dari mana.
+
+Untuk eksperimen berikutnya, saya ingin kita lebih disiplin mencatat skill yang aktif, model, dan contoh hasilnya. Satu screenshot bagus belum cukup menjelaskan workflow yang bisa diulang besok.
+
+## Benchmark yang berhenti karena saldo habis
+
+Mas Riza Fahmi membawa percobaan [DeepSeek Flash lewat Netra](https://eval.rizafahmi.com/insight/netra-deepseek-flash-uncensored/). Ia melaporkan hasil yang menarik dari sisi waktu, token, dan biaya dibandingkan percobaannya yang lain. Mas Fajri lalu mengajak mencoba model lewat [Terarouter](https://terarouter.xyz/models) dan menambahkan saldo agar bisa diuji.
+
+Hasil lanjutannya justru jadi pengingat tentang cara membaca benchmark. Percobaan Terarouter kehabisan saldo sebelum tugas terakhir selesai. Mas Riza Fahmi menyertakan catatan: “Silakan dicek perbandingannya, meski kurang valid karena yg satu kekurangan dana 😬”. [Perbandingannya bisa dibaca di sini](https://eval.rizafahmi.com/?q=uncensored).
+
+Mas Fajri merangkum pengalamannya: “Beda provider emang beda rasa mas, hehehe”. Nama model saja memang belum menjelaskan semua hal yang terjadi selama eksekusi: konfigurasi provider, harness, cache, dan batas saldo bisa ikut memengaruhi hasil yang kita lihat.
+
+Mas Zahid menawarkan patokan yang saya suka: “Kalo aku lebih ke hasil yg didapat sama time to finish task nya sih. 😅 9”. Ia menyarankan menghitung nilai per dolar dari hasil dan waktu penyelesaian. Mas Dias juga membagikan [AICSbench](https://github.com/AICSbench/aicsbench), dengan rencana awal membandingkan framework atau bahasa dari sisi efisiensi token.
+
+Kalau mau mengulang percobaannya, samakan task, batas anggaran, dan kriteria selesai. Catat percobaan yang terhenti sebagai terhenti; jangan sampai angka biaya rendah ternyata cuma berarti pekerjaannya belum kelar.
+
+## ⚡ Quick Hits
+
+- Mas Michael mencoba desktop app [Factory Droid](https://factory.com/) dengan API key sendiri. Ia tertarik karena setup subagent terasa lebih praktis untuk kebutuhannya; ini bisa jadi bahan uji dengan task yang sama di harness berbeda.
+- Mas Zahid membagikan [Everystate](https://github.com/mattzcarey/everystate) untuk teman-teman yang ingin mengeksplorasi formal verification.
+- Mas Fatih membagikan [vphone-cli](https://github.com/Lakr233/vphone-cli) untuk eksperimen virtual iPhone di Mac. Periksa persyaratan project sebelum menjadikannya bagian workflow testing.
+- Mas Didik mengabarkan pembaruan panel Focus dan delegasi agent di [Tycho](https://usetycho.com/).
+- Mas Michael memperbarui [AI SWE Growth](https://ai.swegrowth.id/) dengan daftar berita dan tool. Kalau bingung mencari link yang tenggelam di chat, mulai dari sana.
+
+Simpan yang relevan dengan pekerjaan minggu depan. Kita nggak harus memasang semuanya dalam satu akhir pekan.
+
+## Belajar bareng tanggal 6 Desember
+
+Mas Zikrul membuka pendaftaran [AMPlified Agentic Engineering](https://goakal.com/ahsanprojectsbw/amplified-agentic-engineering). Saya akan menemani praktik pada Minggu, 6 Desember 2026, pukul 08.30–11.30 WIB via Zoom. Tiketnya Rp250.000, termasuk rekaman dan grup diskusi satu bulan setelah kelas.
+
+Biaya penggunaan Amp dan akses model AI ditanggung peserta, terpisah dari tiket. Mas Nur sempat meminta prerequisite diperjelas agar peserta bisa memeriksa kompatibilitas paket yang sudah dimiliki. Permintaan yang tepat, apalagi setelah obrolan langganan Gemini minggu ini.
+
+Sebelum kelas, pastikan Amp sudah bisa menjalankan task sederhana dengan akses model yang akan dipakai. Biar tiga jamnya habis untuk praktik bareng, bukan menebak kenapa akun belum bisa jalan.
+
+## 👥 Kontributor Minggu Ini
+
+- **Mas Fatih** — percobaan frontend dan masalah pemanggilan skill.
+- **Mas Zahid** — kualitas UI, ukuran hasil per biaya, dan formal verification.
+- **Mas Fajri** — alternatif model dan percobaan lintas provider.
+- **Mas Riza Fahmi** — benchmark terbuka beserta keterbatasan eksperimennya.
+- **Mas Naufaldi** — pertanyaan onboarding Amp yang membantu pembaca baru.
+- **Mas Iqbal** — pertimbangan runner untuk build mobile.
+- **Mas Dias** — self-hosted runner dan AICSbench.
+- **Mas Lutfi** — pengalaman pemakaian kredit saat awal mencoba.
+- **Mas Michael** — pengalaman migrasi harness, jawaban setup, dan kurasi tool.
+- **Mas Didik** — pembaruan Tycho.
+- **Mas Zikrul** — pengumuman workshop.
+- **Mas Nur** — pengecekan prerequisite dan kompatibilitas paket.
+- **Zain** — onboarding lewat app dan persiapan workshop.
+
+Pertanyaan setup dari teman yang baru mencoba sering membuka detail yang luput dari pengguna lama. Terima kasih sudah membawanya ke obrolan.
+
+## ✅ Yang Perlu Dicoba Minggu Ini
+
+1. Di [Amp](https://ampcode.com/), jalankan satu task kecil dan cek model routing serta kredit yang terpakai sebelum memigrasikan project besar.
+2. Ulangi satu task frontend dengan dua model dan skill yang sama. Simpan hasil serta jumlah revisinya, supaya perbandingannya lebih berguna daripada ingatan kita sendiri.
+3. Baca [benchmark Mas Riza Fahmi](https://eval.rizafahmi.com/?q=uncensored), lalu tentukan task dan anggaran yang setara kalau ingin mengulangnya.
+4. Kalau ikut [workshop 6 Desember](https://goakal.com/ahsanprojectsbw/amplified-agentic-engineering), uji akses Amp dan model sebelum hari kelas.
+
+Saya sendiri paling penasaran berapa banyak revisi frontend yang bisa dipangkas setelah model dan skill-nya benar-benar cocok. Minggu depan, bawa hasil percobaannya ke grup ya.
+
+*Ditulis dari dalam grup, bukan dari luar.*
+*Zain Fathoni, dengan bantuan [Bro Pro 🚔](https://ark.zainf.dev/#prowl), [Kang Re 📼](https://ark.zainf.dev/#rewind), dan [Lek Jack 🛠️](https://ark.zainf.dev/#wheeljack) — 29 November 2026*
