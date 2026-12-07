@@ -1,0 +1,109 @@
+---
+meta:
+  - title: "Langganan Banyak, Workflow Belum Nyambung — AI Tools Digest #45"
+  - name: description
+    content: "Model, harness, akses mobile, dan biaya verifikasi. Rangkuman dari grup AI Tools SWE GROWTH, 29 Nov–7 Des 2026."
+  - lang: id
+  - author: Zain Fathoni
+  - date: "2026-12-07"
+  - property: og:title
+    content: "Langganan Banyak, Workflow Belum Nyambung — AI Tools Digest #45"
+  - property: og:description
+    content: "Model, harness, akses mobile, dan biaya verifikasi. Rangkuman dari grup AI Tools SWE GROWTH, 29 Nov–7 Des 2026."
+  - property: og:url
+    content: "https://www.zainfathoni.com/blog/ai-tools-swe-growth-nov-29-dec-7-2026"
+  - property: og:image
+    content: "https://www.zainfathoni.com/assets/blog-og-ai-tools-digest-45.png"
+  - property: og:image:width
+    content: "1200"
+  - property: og:image:height
+    content: "630"
+  - property: og:image:alt
+    content: "Langganan Banyak, Workflow Belum Nyambung — AI Tools Digest #45"
+  - name: twitter:card
+    content: summary_large_image
+
+---
+
+import { PostHeader } from "~/components/PostHeader";
+
+export const meta = () => attributes.meta;
+
+<PostHeader {...attributes} />
+
+# Langganan Banyak, Workflow Belum Nyambung — AI Tools Digest #45
+
+Mas Dias masih kesulitan menghabiskan kuota Gemini. Bukan karena kehabisan pekerjaan, tapi karena akses dari HP dan integrasi ke harness yang dipakai sehari-hari belum senyaman yang dia mau. Ini cukup menggambarkan obrolan kita minggu ini: punya langganan belum tentu berarti punya workflow yang enak.
+
+Rangkuman ini mengambil 1.144 rekaman pesan teks dan media berteks dari 29 November malam sampai 7 Desember pagi. Angka itu termasuk balasan dan reaksi, bukan jumlah pendapat independen. Saya memilih percakapan yang punya pengalaman konkret; rumor model dari linimasa tidak saya jadikan berita rilis.
+
+## Model bagus, tapi dipakai lewat mana?
+
+[Gemini](https://gemini.google.com) bikin Mas Fatih berubah pikiran. Setelah mencoba model yang disebut Neon dalam obrolan, dia bilang, *"semua akan gemini pada waktunya 😭🤣😆"*. Antusiasmenya datang dari pemakaian sendiri, bukan sekadar melihat screenshot benchmark.
+
+Tapi antusias pada model belum otomatis bikin orang pindah aplikasi. Mas Dias sudah punya langganan, masih mencari cara supaya bisa bergantian antara laptop dan HP tanpa banyak gesekan. Dia juga cerita pernah pindah dari [Claude Code](https://code.claude.com) ke [Amp](https://ampcode.com) karena ingin tetap bekerja dengan model lain saat limit Claude habis.
+
+Mas Naufaldi menyukai multi-agent, orchestration, dan kemudahan mengecek limit pada harness alternatif yang dia pakai. *"bagus banget asli wkwkw"*, katanya. Di percakapan yang sama, dia tetap mengkritik pengalaman model tertentu lewat Amp dan menyebut sudah mengirim feedback in-app. Kita bisa suka suatu harness tanpa harus suka semua kombinasi model di dalamnya.
+
+Perbandingan [Codex](https://openai.com/codex/) dan Claude juga tidak selesai dengan harga bulanan. Mas Fatih merasa kapasitas penggunaan GPT lebih cocok setelah perubahan limit yang dia alami, tetapi masih menghargai inisiatif Claude. Mas Michael mengingatkan bahwa pengalaman dan data orang lain bisa berbeda. Ini laporan pemakaian peserta, bukan tabel kuota resmi yang berlaku untuk semua akun.
+
+Nasihat Mas Michael cukup praktis: *"debat2 mana bagus gak bakal habis 😂 seperti pesan saya cobain sendiri kalau cocok bagus kalau enggak berarti bukan selera anda 😂"*. Buat saya, uji yang berguna minggu ini adalah mengambil satu task repo sendiri, lalu mencatat waktu sampai selesai dan berapa kali harus turun tangan, bukan menambah langganan dulu.
+
+## Personal agent masih perlu aplikasi sendiri?
+
+Mbak Eka melempar pertanyaan yang menarik: setelah ADE makin canggih, apakah [Hermes](https://github.com/NousResearch/hermes-agent) atau [OpenClaw](https://openclaw.ai) masih perlu dipakai terpisah?
+
+Pengalamannya dengan Amp sudah melebar dari coding. *"Sejauh ini Amp gak nolak tuh dikasih task2 productivity general (Calendar management, email labeling), summarize artikel tentang exercise & health."* Itu pengalaman Mbak Eka, bukan jaminan bahwa semua integrasi langsung tersedia tanpa setup.
+
+Mas Oshi menjawab lebih singkat: *"Saya.. berhenti pake claw-claw-an.."* Mas Michael justru masih memakai Hermes untuk belajar dan percakapan, sambil menjaga Amp tetap terpisah untuk pekerjaan dan proyek. Dua pilihan yang masuk akal karena batas kebutuhannya berbeda.
+
+Ada ganjalan lain: self-learning yang terdengar menarik belum tentu menghasilkan memori yang akurat. Mbak Eka mengeluhkan kualitas hasil pada model yang pernah dia pakai. Mas Michael mengakui komprominya; memakai model lebih murah tetap kadang membutuhkan kesabaran. Jadi, memindahkan semua tugas ke agent yang mengingat banyak hal juga membawa pekerjaan memeriksa ingatannya.
+
+Ketika Mas Zahid menanyakan pengguna nonteknis, Mbak Eka menambahkan, *"Iya sih kalo family berurusan sm orang lain, butuh normie friendly interface"*. Saya rasa ini batas yang perlu kita uji sebelum menyarankan setup pribadi ke keluarga: apakah mereka bisa memakainya sendiri, tanpa kita selalu menjadi operator?
+
+## Cepat shipping, siapa yang memastikan aman?
+
+Mas Iqbal mengingatkan bahwa verifikasi aplikasi mobile bisa mahal. Menurut pengalamannya, screenshot saja tidak cukup; ada perilaku perangkat atau emulator yang tetap perlu diperiksa. Membuat agent menulis kode dan membuat agent membuktikan hasilnya benar adalah dua bagian pekerjaan yang sama-sama makan sumber daya.
+
+Mbak Eka kemudian bertanya apakah E2E di pipeline cukup untuk menganggap perubahan relatif aman. Mas Zahid menjelaskan praktiknya: tetap ada staging sebelum production untuk web yang tidak terlalu kritis, sedangkan mobile masih memakai canary release. Dia tidak mengajukan satu aturan deploy untuk semua sistem.
+
+Contoh kecil dari sisi pengguna justru muncul di Amp. Mbak Eka melihat sidebar berubah beberapa kali, lalu menulis, *"Tiba2 filter ilang"*. Mas Michael menyarankan memeriksa custom sidebar experimental, sambil membahas bahwa aksesnya dapat berbeda menurut paket. Kecepatan iterasi terasa menyenangkan sampai kebiasaan pengguna ikut berubah setiap beberapa hari.
+
+Saya ingin mempertahankan pertanyaan Mbak Eka itu saat membahas shipping cepat: test apa yang benar-benar bisa menangkap kegagalan fitur yang sedang kita ubah? Pipeline hijau saja belum menjawabnya.
+
+## ⚡ Quick Hits
+
+- **Satu eksperimen Copilot.** Mas Oshi membagikan perbandingan [GitHub Copilot](https://github.com/features/copilot/plans) Fusion dengan Opus pada task yang sama. Ia melaporkan selisih durasi 14 jam, kredit 88% lebih sedikit, dan skor hasil 80 lawan 77. Artefak serta rubrik lengkap tidak ikut tersedia dalam percakapan ini, jadi jangan baca angka itu sebagai benchmark umum.
+- **Terminal dari iPad.** Mas Didik baru dua hari mencoba [Rex](https://www.superlogical.com/rex) dan merasa respons input ke laptop cepat. Menarik untuk diuji dengan koneksi sendiri, belum alasan menganggap semua alternatif pasti kalah.
+- **Amp di pergelangan tangan.** Tautan [Amp on Apple Watch](https://ampcode.com/news/amp-on-apple-watch) bikin saya kepikiran interaksi sambil jogging atau nge-gym. Belum saya tulis sebagai pengalaman pemakaian.
+- **AI malah main game.** Mas Arif mengingatkan, *"pak, pake AI itu supaya dia yg ngerjain kerjaan kantor, jd ente bisa puas main game.."* 😅 Pengingat bagus sebelum kita mengotomasi hobi yang justru ingin dinikmati sendiri.
+
+Dari daftar ini, saya akan memilih yang menghilangkan hambatan harian dulu. Tidak semua demo baru perlu masuk setup.
+
+## 👥 Kontributor Minggu Ini
+
+- **Mas Fatih** — pengalaman Gemini serta kompromi kapasitas dan inisiatif model.
+- **Mas Dias** — perpindahan harness dan kebutuhan akses mobile.
+- **Mas Naufaldi** — orchestration, limit, dan feedback pengalaman model.
+- **Mas Michael** — perbedaan preferensi, penggunaan Hermes, dan perubahan fitur Amp.
+- **Mbak Eka** — produktivitas di luar coding, akses keluarga, serta pertanyaan tentang testing.
+- **Mas Oshi** — konsolidasi aplikasi dan eksperimen Copilot.
+- **Mas Zahid** — staging, canary, dan kebutuhan pengguna nonteknis.
+- **Mas Iqbal** — biaya dan batas verifikasi mobile.
+- **Mas Didik** — pengalaman awal memakai Rex.
+- **Mas Arif** — pengingat tentang pekerjaan mana yang layak diserahkan ke AI.
+- **Zain** — kemungkinan interaksi lewat Apple Watch.
+
+Kalau mau mengulang eksperimen mereka, bawa juga konteks task dan batasannya; itu bagian yang paling mudah hilang saat kutipan diteruskan.
+
+## ✅ Yang Perlu Dicoba Minggu Ini
+
+1. **Uji satu task, bukan lima langganan.** Pakai task yang sama di [Amp](https://ampcode.com) dan alat yang sudah kamu punya. Catat hasil yang lolos test, koreksi manual, serta waktu tunggu limit.
+2. **Audit kebutuhan personal agent.** Sebelum menambah [Hermes](https://github.com/NousResearch/hermes-agent), tulis tugas yang belum tertangani, siapa penggunanya, dan bagaimana memeriksa hasilnya.
+3. **Coba terminal mobile dengan pekerjaan kecil.** Jika akses dari tablet jadi hambatan, uji [Rex](https://www.superlogical.com/rex) pada koneksi sehari-hari sebelum memindahkan workflow utama.
+4. **Sisihkan waktu membaca.** Mas Zahid membagikan [tulisan ClickHouse tentang tujuan software di era vibe coding](https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software). Jadikan bahan diskusi tim, bukan pengganti pengujian aplikasi sendiri.
+
+Untuk minggu depan, saya lebih ingin tahu task mana yang akhirnya selesai dengan lebih sedikit pengawasan daripada siapa yang berhasil menambah kuota paling banyak.
+
+*Ditulis dari dalam grup, bukan dari luar.*
+*Zain Fathoni, dengan bantuan [Bro Pro 🚔](https://ark.zainf.dev/#prowl), [Kang Re 📼](https://ark.zainf.dev/#rewind), dan [Lek Jack 🛠️](https://ark.zainf.dev/#wheeljack) — 7 Desember 2026*
