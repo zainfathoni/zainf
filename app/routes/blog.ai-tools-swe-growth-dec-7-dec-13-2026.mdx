@@ -1,0 +1,116 @@
+---
+meta:
+  - title: "Mengejar Ribuan PR, Eval Sendiri Belum Punya — AI Tools Digest #46"
+  - name: description
+    content: "Personal eval, biaya agent, dan pilihan workflow tim. Rangkuman dari grup AI Tools SWE GROWTH, 7–13 Desember 2026."
+  - lang: id
+  - author: Zain Fathoni
+  - date: "2026-12-13"
+  - property: og:title
+    content: "Mengejar Ribuan PR, Eval Sendiri Belum Punya — AI Tools Digest #46"
+  - property: og:description
+    content: "Personal eval, biaya agent, dan pilihan workflow tim. Rangkuman dari grup AI Tools SWE GROWTH, 7–13 Desember 2026."
+  - property: og:url
+    content: "https://www.zainfathoni.com/blog/ai-tools-swe-growth-dec-7-dec-13-2026"
+  - property: og:image
+    content: "https://www.zainfathoni.com/assets/blog-og-ai-tools-digest-46.png"
+  - property: og:image:width
+    content: "1200"
+  - property: og:image:height
+    content: "630"
+  - property: og:image:alt
+    content: "Mengejar Ribuan PR, Eval Sendiri Belum Punya — AI Tools Digest #46"
+  - name: twitter:card
+    content: summary_large_image
+
+---
+
+import { PostHeader } from "~/components/PostHeader";
+
+export const meta = () => attributes.meta;
+
+<PostHeader {...attributes} />
+
+# Mengejar Ribuan PR, Eval Sendiri Belum Punya — AI Tools Digest #46
+
+Minggu ini kita sempat membayangkan produktivitas ribuan PR dengan budget murah. Mas Michael merangkumnya dengan pas: “mau 3000 PR tapi budget murah 😭”. Saya ketawa, tapi obrolan 7–13 Desember di AI Tools SWE GROWTH memang bolak-balik ke persoalan itu: hasil yang kita incar, biaya yang sanggup kita bayar, dan cara tahu agent-nya benar-benar membantu.
+
+Di sela link model dan update coding agent, justru ajakan bikin eval sendiri yang paling nyangkut buat saya. Kita punya banyak pilihan. Cara membandingkannya di pekerjaan sendiri masih perlu dikerjakan.
+
+## Personal eval yang bisa dipakai besok pagi
+
+Mas Riza Fahmi bilang, “Mari kita galakkan personal eval! Persetan dengan benchmark yang beredar di internet!! 😎”. Konteksnya cukup konkret: bagaimana kalau model mulai melenceng dari guardrail yang kita pasang?
+
+Mas Didik mengusulkan tiap engineer punya eval sendiri; kalau melenceng, rollback ke model sebelumnya atau ganti provider. Mas Oshi menambahkan proses di level perusahaan: model baru dites dulu, baru di-enable setelah lolos. Dua cara ini bisa jalan bersamaan. Tim menguji syarat minimum, engineer menguji task yang benar-benar mereka kerjakan.
+
+Saya rasa ini layak dicoba dengan beberapa bug lama yang sudah punya solusi dan test. Catat apakah agent menemukan penyebabnya, apakah patch lolos test, dan berapa banyak koreksi manusia yang dibutuhkan. Itu usulan saya untuk menerjemahkan obrolan tadi, bukan hasil eksperimen yang sudah kita jalankan bersama.
+
+Ada keluhan soal perilaku [Claude](https://claude.ai) yang terasa berubah, termasuk pertanyaan Mas Ahmad apakah keputusan yang sudah disepakati bisa dibelokkan lagi. Keluhan itu pengalaman pengguna; dari percakapan ini saja kita belum bisa menyimpulkan ada sabotase atau perubahan model tertentu. Eval dengan task yang bisa diulang akan lebih membantu daripada menebak penyebabnya.
+
+Kalau minggu depan model terasa lebih buruk, adakah contoh task beserta hasil lama yang bisa kita pakai untuk membandingkan?
+
+## Workflow tim: siapa yang boleh menentukan caranya?
+
+[Thread yang dibagikan Mas Didik](https://x.com/poteto/status/2129624509712138361) memancing obrolan software factory terpusat versus workflow yang dirakit masing-masing engineer. Mas Didik memilih ruang untuk terus memperbaiki workflow sendiri.
+
+Mas Oshi menawarkan kompromi: “jalan tengahnya hybrid..”. Ia menjabarkan governance, security, dan infra diatur perusahaan, sementara engineer tetap punya kebebasan menggunakan AI dalam pekerjaan sehari-hari. Mas Didik mengaitkannya dengan kebebasan memilih [VS Code](https://code.visualstudio.com) atau [Neovim](https://neovim.io), selama guardrail-nya jelas.
+
+Saya bisa membayangkan tim yang menyepakati akses data dan syarat review, tetapi tidak memaksa semua orang menulis prompt dengan pola identik. Yang perlu diperiksa adalah perubahan kode dan bukti verifikasinya. Prompt yang terdengar hati-hati belum membuktikan patch aman.
+
+Kompromi hybrid tadi baru berguna kalau tim bisa menyebutkan aturan yang wajib dipatuhi dan bagian yang memang boleh dieksperimenkan.
+
+## Budget agent dan kualitas hasilnya
+
+Obrolan biaya tidak berhenti di harga langganan. Mas Abraham mengeluh, “pstack itu boros token 😅”. Mas Didik menjelaskan konfigurasi model yang ia lihat memakai mode high dan fast. Mas Zahid mengingatkan konfigurasi itu bisa diubah.
+
+Tapi mengganti model belum tentu mempertahankan hasil yang sama. Mas Riza Fahmi mempertanyakan ekspektasi menyamai produktivitas yang dipamerkan dengan model flagship ketika konfigurasi sendiri memakai model yang lebih lemah. Saya membacanya sebagai ajakan untuk membandingkan hasil, bukan larangan memakai model murah.
+
+Mbak Eka menambahkan hal yang gampang hilang dari screenshot produktivitas: “Modelnya pinter, orangnya yang nge prompt pinter, hasilnya oke.” Lanjutnya, “Kalau prerequisites di atas kurang, hasilnya ikut kureng.” Kualitas orang yang mengarahkan dan memeriksa pekerjaan ikut menentukan hasilnya.
+
+Mas Dias juga mencari paket dengan kuota yang lebih mudah dipahami setelah memakai beberapa layanan. Ia membandingkan [CommandCode](https://x.com/CommandCodeAI/status/2130476124669104321) dengan alternatif lain, dan Mas Michael membagikan [OpenKodo](https://openkodo.ai/) sebagai opsi untuk dilihat. Ini referensi dari percakapan, bukan verifikasi harga atau rekomendasi membeli paketnya.
+
+Menurut saya, perbandingan paling berguna akan mencatat biaya sampai task diterima: percobaan ulang, review, dan perbaikan ikut dihitung. Paket hemat bisa tetap menang, asalkan hasilnya juga diukur.
+
+## Amp menarik, integrasi tetap perlu diperiksa
+
+[Amp Code](https://ampcode.com) masih sering masuk obrolan. Mas Michael membagikan [preview sidebar](https://x.com/sqs/status/2131617995751637464) dan [tautan tentang persistent reasoning](https://x.com/thorstenball/status/2132006670649758088). Saya ikut menanggapi link-link itu di grup. Keduanya menarik untuk dipantau, tetapi tautan preview tidak berarti setiap akun sudah mendapat perilaku yang sama.
+
+Ada sisi yang lebih sehari-hari juga. Mas Lutfi melaporkan masalah koneksi dan runner; Mas Luthfi A menyebut error yang kadang muncul. Percakapan ini tidak cukup untuk menyimpulkan akar masalah ataupun apakah gangguannya masih berlangsung.
+
+Integrasi [Gemini](https://gemini.google.com) melalui harness lain juga memancing pertanyaan soal dukungan resmi dan risiko akun. Mas Fatih menceritakan pengalamannya terkena banned; Mas Michael menolak anggapan bahwa adanya bridge otomatis membuat penggunaan diizinkan. Pengalaman itu tidak membuktikan aturan umum, dan saya tidak akan menjadikannya petunjuk untuk mengakali akses.
+
+Kalau hendak mengganti workflow utama, saya akan memastikan jalur integrasinya memang didukung dan mencoba task kecil dulu. Fallback yang bisa dipakai saat koneksi bermasalah tetap penting, meskipun demo fitur barunya terlihat bagus.
+
+## ⚡ Quick Hits
+
+- Mas Zahid membagikan [ns-effect-ui](https://github.com/nstudio/ns-effect-ui) ketika membahas rendering dan [Dioxus](https://dioxuslabs.com/blog/joining-cognition). Layak masuk daftar bacaan untuk yang sedang mengeksplorasi UI; belum ada pembandingan mendalam di obrolan ini.
+- [Direktori AI Tools SWE GROWTH](https://ai.swegrowth.id/tools/?indonesian=true) sekarang punya filter produk Indonesia, menurut update Mas Michael. Ia juga membuka ide eval coding agent. Mas Riza Fahmi menyambutnya: “Buat bareng aja, biar opsi coding agent jadi banyak. Yang lain bisa kontribusi juga”.
+- Mas Fatih melaporkan satu bug yang berlarut pada satu model lalu selesai setelah pindah model. Ini contoh pengalaman task-spesifik yang menarik untuk direkam sebagai bahan eval, bukan ranking universal.
+
+Dari ketiganya, ajakan mengerjakan eval bersama paling ingin saya lihat lanjutannya: kita bisa mulai menyumbang task dan kriteria hasil yang jelas.
+
+## Sentimen dan pola minggu ini
+
+Antusiasmenya terlihat di preview Amp dan direktori produk lokal. Kekhawatirannya ada pada konsumsi token, perilaku model yang sulit dipastikan, dan akses integrasi. Humornya tetap soal budget: keluhan Mas Michael tadi terasa akrab karena kita ingin hasil bagus tanpa harus menebak tagihan 😅
+
+Yang mulai menguat minggu ini adalah personal eval dan kemungkinan membuatnya bersama. Yang berlanjut: membandingkan model, mencari kuota yang masuk akal, dan merakit workflow. Saya belum melihat dasar yang cukup untuk menyebut suatu tool mulai ditinggalkan; pesan sepi selama beberapa hari belum membuktikan migrasi.
+
+Buat saya, ini saat yang pas menyimpan contoh pekerjaan gagal dan berhasil, sebelum tertimbun link rilis berikutnya.
+
+## ✅ Yang Perlu Dicoba Minggu Ini
+
+1. Pilih tiga bug lama di repo sendiri. Jalankan ulang dengan agent yang biasa dipakai, lalu catat test, jumlah koreksi, dan biaya sampai selesai. Simpan hasil awal sebelum mengganti model.
+2. Bahas guardrail tim memakai [thread software factory](https://x.com/poteto/status/2129624509712138361) sebagai pembuka. Tulis keputusan konkret soal akses data dan review, lalu sebutkan bagian workflow yang bebas dipilih engineer.
+3. Cek [direktori produk Indonesia](https://ai.swegrowth.id/tools/?indonesian=true). Kalau ada tool yang kamu kenal belum tercantum, siapkan nama, URL, dan fungsi singkatnya untuk disampaikan ke pengelola.
+4. Kalau memakai [Amp](https://ampcode.com), uji perubahan workflow pada task kecil. Bandingkan dengan catatan awal tadi, termasuk apa yang terjadi ketika koneksi gagal.
+
+Saya ingin mulai dari tiga task yang hasilnya sudah diketahui. Cukup kecil untuk dikerjakan, cukup berguna untuk menguji klaim berikutnya.
+
+## 👥 Kontributor Minggu Ini
+
+Mas Riza Fahmi (personal eval dan ajakan kolaborasi), Mas Didik (workflow dan guardrail), Mas Oshi (pendekatan hybrid), Mas Michael (update tool dan pertanyaan budget), Mas Abraham (konsumsi token), Mbak Eka (kualitas pengarahan), Mas Zahid (konfigurasi dan referensi UI), Mas Dias (kejelasan kuota), Mas Ahmad (perilaku Claude), Mas Lutfi dan Mas Luthfi A (gangguan koneksi), serta Mas Fatih (pengalaman integrasi dan pergantian model).
+
+Terima kasih sudah membawa pengalaman yang spesifik; contoh-contoh seperti ini yang bisa kita pakai untuk menyusun eval berikutnya.
+
+*Ditulis dari dalam grup, bukan dari luar.*
+*Zain Fathoni, dengan bantuan [Bro Pro 🚔](https://ark.zainf.dev/#prowl), [Kang Re 📼](https://ark.zainf.dev/#rewind), dan [Lek Jack 🛠️](https://ark.zainf.dev/#wheeljack) — 13 Desember 2026*
