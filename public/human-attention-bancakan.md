@@ -1858,7 +1858,7 @@ style: |
 
 <h3 class="signature">Zain Fathoni</h3>
 
-Senior Software Engineer at BookThatApp, based in Yogyakarta, Indonesia.
+Senior Software Engineer based in Yogyakarta, Indonesia.
 
 <span class="nw">Community builder</span> <span class="nw">(Ketua <a href="https://vibefromcafe.id">VibeFromCafe.id</a>)</span><br><span class="nw">Agentic Engineering Practitioner</span>
 
