@@ -9,6 +9,24 @@ export type Talk = {
 
 export const conferences: Talk[] = [
   {
+    slug: "bancakan-2026",
+    date: "2026-12-19",
+    title: "(Human) Attention is All You Need",
+    description:
+      "Why do we feel busier when AI saves us time? From five voice notes at once to a shared table in Jogja, I explore how to choose what needs our attention and when to say cukup.",
+    event: "Bancakan 2026",
+    resources: [
+      {
+        href: "/human-attention-bancakan.html",
+        label: "Open slides",
+      },
+      {
+        href: "/human-attention-bancakan.pdf",
+        label: "Download PDF",
+      },
+    ],
+  },
+  {
     slug: "idsw-2026",
     date: "2026-11-22",
     title: "(Human) Attention is All You Need",
@@ -263,24 +281,6 @@ export const conferences: Talk[] = [
 ];
 
 export const meetups: Talk[] = [
-  {
-    slug: "bancakan-2026",
-    date: "2026-12-19",
-    title: "(Human) Attention is All You Need",
-    description:
-      "Why do we feel busier when AI saves us time? From five voice notes at once to a shared table in Jogja, I explore how to choose what needs our attention and when to say cukup.",
-    event: "Bancakan 2026",
-    resources: [
-      {
-        href: "/human-attention-bancakan.html",
-        label: "Open slides",
-      },
-      {
-        href: "/human-attention-bancakan.pdf",
-        label: "Download PDF",
-      },
-    ],
-  },
   {
     slug: "gsih-career-lab-jogja-2026",
     date: "2026-11-26",
