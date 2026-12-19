@@ -2445,19 +2445,19 @@ Sumber: https://vibefromcafe.id (screenshot dari preview https://bce71bf3.vibefr
 <div class="showcase">
 <div>
 
-<span class="eyebrow">Vibe From Cafe · Jogja</span>
+<span class="eyebrow">Vibe From Cafe · Bancakan 2026</span>
 
 ## Siapa di sini yang pernah ikut ngoding bareng di kafe?
 
 </div>
-<img src="assets/bancakan/jogja-meet.jpg" alt="Vibe From Cafe members working together at a café in Jogja">
+<img src="assets/bancakan/bancakan-group.jpg" alt="Bancakan 2026 attendees posing together on the steps outside the venue">
 </div>
 
 <!--
-P7.2 (lanjutan) — VFC Jogja
+P7.2 (lanjutan) — Bancakan 2026
 TIMING: sekitar 10 detik.
 
-Siapa di sini yang pernah ikut ngoding bareng di kafe? [Tunggu sebentar.] Ini teman-teman VFC di Jogja. Kalau teman di sebelah kalian lagi mentok, biasanya kalian bilang apa?
+Siapa di sini yang pernah ikut ngoding bareng di kafe? [Tunggu sebentar.] Ada yang lihat dirinya di foto ini? Kalau teman di sebelah kalian lagi mentok, biasanya kalian bilang apa?
 -->
 
 ---
