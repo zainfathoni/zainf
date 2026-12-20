@@ -1,0 +1,113 @@
+---
+meta:
+  - title: "Effort High, Task Belum Selesai — AI Tools Digest #47"
+  - name: description
+    content: "Medium vs high, eval plan, dan harness sendiri. Rangkuman dari grup AI Tools SWE GROWTH, 13–20 Desember 2026."
+  - lang: id
+  - author: Zain Fathoni
+  - date: "2026-12-20"
+  - property: og:title
+    content: "Effort High, Task Belum Selesai — AI Tools Digest #47"
+  - property: og:description
+    content: "Medium vs high, eval plan, dan harness sendiri. Rangkuman dari grup AI Tools SWE GROWTH, 13–20 Desember 2026."
+  - property: og:url
+    content: "https://www.zainfathoni.com/blog/ai-tools-swe-growth-dec-13-dec-20-2026"
+  - property: og:image
+    content: "https://www.zainfathoni.com/assets/blog-og-ai-tools-digest-47.png"
+  - property: og:image:width
+    content: "1200"
+  - property: og:image:height
+    content: "630"
+  - property: og:image:alt
+    content: "Effort High, Task Belum Selesai — AI Tools Digest #47"
+  - name: twitter:card
+    content: summary_large_image
+
+---
+
+import { PostHeader } from "~/components/PostHeader";
+
+export const meta = () => attributes.meta;
+
+<PostHeader {...attributes} />
+
+# Effort High, Task Belum Selesai — AI Tools Digest #47
+
+Pakai effort high terasa irit buat Mas Fajri. Mas Naufaldi justru menyarankan turun: “medium udah cukup kok mas for most task”. Minggu ini kita ketemu lagi masalah yang susah dijawab lewat daftar harga: setting yang enak buat satu orang belum tentu enak buat pekerjaan orang lain.
+
+Obrolan 13–20 Desember melebar dari pilihan effort ke cara menilai plan, lalu ke alasan bikin harness sendiri. Saya lebih tertarik mengikuti pengalaman yang sudah dicoba daripada ikut menyimpulkan setiap model baru pasti menang. Apalagi beberapa tautan di grup baru sebatas pengumuman atau ajakan mencoba.
+
+## High kalau memang perlu
+
+Mas Fajri membuka cerita dengan pengalaman ngoding santai memakai effort high yang menurutnya irit. Mas Naufaldi punya kebiasaan berbeda: normal sudah cukup, dan untuk banyak task dia menyarankan medium. Mas Fajri pun bilang akan mencoba effort di bawah high.
+
+Keduanya sedang membicarakan penggunaan sendiri. Kita belum punya catatan task identik, jumlah percobaan, dan hasil test yang bisa dipakai untuk menyatakan setting mana paling hemat. Saya rasa percakapan seperti ini lebih berguna kalau diteruskan dengan satu contoh pekerjaan nyata. Hemat kuota tapi perlu mengulang tiga kali juga belum tentu hemat waktu.
+
+Ketika [Capy](https://capy.ai/) masuk obrolan, Mas Naufaldi cukup terbuka: dia belum bisa membandingkan konsumsi frontier model dengan paket langganan lain karena belum membuat benchmark. Dia juga menyebut status ambassador-nya. Itu konteks penting sebelum pembaca menjadikan pengalaman seseorang sebagai perkiraan biaya sendiri.
+
+Mas Michael, yang sering mencoba layanan berbeda, ikut jadi sasaran candaan soal banyaknya langganan. Jawabnya: “mana ada mas saya karyawan biasa aja kere hore 🤣”. Relate. Daftar tool bisa panjang, anggaran tetap perlu dipilih.
+
+Buat minggu depan, saya ingin lihat perbandingan satu bug kecil di medium dan high: mana yang sampai test lulus duluan, dan berapa kuota yang habis?
+
+## Plan juga perlu diperiksa
+
+Di [Amp](https://ampcode.com), Mas Michael sedang mencoba memisahkan peran model utama dari model untuk decision dan eval. Dia menyebut [TypeSafe](https://typesafe.ai/) Jev dan [LangChain](https://langchain.com/) Raven dalam eksperimennya. Sasaran yang dia tulis cukup spesifik: “buat eval hasil plan yang dia generate berdasarkan task yang aku kasih”.
+
+Ini masih percobaan. Belum ada hasil terukur di obrolan yang bisa kita pakai untuk mengklaim kombinasi tersebut menurunkan biaya atau menghilangkan kesalahan. Tapi pertanyaannya bisa langsung dipakai: sebelum agent mengeksekusi plan, apakah plan itu menjawab request kita?
+
+Mas Michael juga membagikan [tautan tulisan eval dari tim Uber](https://x.com/UberEng/status/2133247173173408237). Saya mencatatnya sebagai bahan baca yang dibagikan, bukan bukti bahwa setup eksperimennya sudah setara dengan evaluasi tim tersebut.
+
+Kalau mau mencoba pola ini, mulai dari penilaian yang bisa diperiksa manusia: bagian request mana yang terlewat, asumsi mana yang belum dibuktikan, dan test apa yang akan menunjukkan pekerjaan selesai. Simpan plan sebelum dan sesudah koreksi. Tanpa pembanding itu, kita sulit tahu apakah evaluator membantu atau cuma menambah satu panggilan model.
+
+## Harness sendiri, sesuai kerja sendiri
+
+Mas Michael membagikan [Nanocode](https://nanocode.xyz/) dan kemudian [source Tern](https://github.com/stencil-hq/tern). Mas Riza Fahmi juga menyebut Tern bersama [omp](https://github.com/can1357/oh-my-pi). Banyaknya pilihan memancing pertanyaan soal kenapa developer bikin harness sendiri.
+
+Jawaban Mas Michael: “kan harness yang dibuat ikut idealisme creatornya, wkwwk”. Dia lalu menguraikan pertimbangan workflow, penggunaan token, dan memory. Jadi ada alasan yang lebih konkret daripada sekadar ingin punya coding agent dengan nama sendiri.
+
+Tetap ada ongkosnya. Kalau saya memilih harness baru, saya juga harus mengecek apakah cara review dan verifikasinya cocok dengan pekerjaan yang sudah jalan. Link repository memberi kesempatan membedah implementasi; jumlah pilihan saja belum membantu memutuskan.
+
+Di sisi pemakaian sehari-hari, Mas Naufaldi masih memberi penilaian positif pada ekosistem [OpenCode](https://opencode.ai/). Mas Michael menilai pilihan antara itu dan [Command Code](https://commandcode.ai/) sebagai soal kecocokan, berdasarkan dua layanan yang dia pakai. Angka paket yang disebut dalam chat sebaiknya dianggap konteks saat percakapan, bukan janji harga untuk pembaca.
+
+Sementara itu, Mas Luthfi menanggapi tautan pembaruan desktop OpenCode dengan “spill review nya kalo bagus wkwkw”. Artinya kita masih menunggu pengalaman pemakaian, belum mendapat review. Sebelum pindah, coba satu task kecil di harness baru dan bandingkan dengan workflow yang sudah kamu kenal.
+
+## Benchmark naik, waktu selesai bagaimana?
+
+Tautan pembaruan [DeepSeek](https://deepseek.com/) memicu antusiasme. Mas Michael membagikan [post dari akun DeepSeek](https://x.com/deepseek_ai/status/2132452693746864478), sementara Mas Fajri membuat plesetan: “Kan keren tuh DeepSeek flash sale”. 😅
+
+Mas Zahid membawa diskusi kembali ke pekerjaan: “time to finish task nya masih kurang ds terbaru, dia masih ovt”. Ini laporan pengalamannya, bukan kesimpulan bahwa model tersebut lambat untuk semua orang. Tetapi ukuran yang dia tanyakan memang sering hilang waktu kita membandingkan skor atau kecepatan keluarnya token.
+
+Kalau agent cepat menghasilkan jawaban tetapi perlu diarahkan berulang kali, pekerjaan kita tetap menunggu. Sebaliknya, respons yang lebih lama bisa masuk akal kalau patch-nya benar dan test-nya lewat. Kita perlu mencatat keseluruhan percobaan, termasuk retry dan koreksi manual.
+
+[Harness leaderboard yang dibagikan di grup](https://huggingface.co/spaces/harness-hub/harness-leaderboard) bisa jadi bahan awal untuk memilih kandidat. Untuk keputusan langganan saya sendiri, hasil task yang mirip pekerjaan sehari-hari tetap perlu ikut dihitung. Berapa lama sampai perubahan bisa direview tanpa membuka bug baru?
+
+## ⚡ Quick Hits
+
+- Mas Michael membagikan [pengumuman Capy swarm](https://x.com/capydotai/status/2133972355907309693). Mas Naufaldi tertarik, tetapi terang-terangan bilang belum mencoba. Masukkan daftar pantauan dulu.
+- Mas Zahid menceritakan eksperimen menyusun ulang prompt dengan referensi pola expert untuk UX. Itu pengalaman yang menarik diuji ulang, belum alasan menyatakan effort low selalu menghasilkan desain lebih baik.
+- Mas Michael mengingatkan agar promosi patungan satu akun dipakai bersamaan tidak dilakukan di grup. Untuk digest ini, kita tetap fokus pada pengalaman tool dan workflow yang bisa dicoba lewat akses resmi.
+
+Kalau waktu eksplorasi terbatas, pilih satu percobaan yang hasilnya bisa kamu bandingkan minggu depan.
+
+## ✅ Yang Perlu Dicoba Minggu Ini
+
+- Di harness yang sudah dipakai, bandingkan medium dan high pada bug yang sama. Catat retry dan hasil test, bukan cuma kesan respons pertama.
+- Baca [source Tern](https://github.com/stencil-hq/tern) untuk melihat apakah pendekatan harness-nya menjawab kebutuhan workflow kamu sebelum memindahkan pekerjaan.
+- Buat checklist eval plan sederhana: cakupan request, asumsi, dan cara verifikasi. Coba secara manual dulu sebelum menambah evaluator otomatis.
+- Gunakan [harness leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) sebagai daftar kandidat, lalu jalankan task pembanding sendiri.
+
+Simpan hasil percobaannya; minggu depan kita bisa membahas selisih yang nyata.
+
+## 👥 Kontributor Minggu Ini
+
+- **Mas Naufaldi** — pilihan effort, pengalaman Capy, dan preferensi OpenCode.
+- **Mas Fajri** — pengalaman effort high dan candaan DeepSeek flash sale.
+- **Mas Michael** — eksperimen eval plan, tautan harness, dan perbandingan layanan.
+- **Mas Zahid** — waktu sampai task selesai dan eksperimen prompt UX.
+- **Mas Riza Fahmi** — Tern dan omp dalam diskusi harness.
+- **Mas Luthfi** — permintaan review desktop OpenCode.
+
+Kalau kamu mencoba salah satu setup di atas, bawa contoh task dan hasilnya supaya obrolan berikutnya bisa lebih spesifik.
+
+*Ditulis dari dalam grup, bukan dari luar.*
+*Zain Fathoni, dengan bantuan [Bro Pro 🚔](https://ark.zainf.dev/#prowl), [Kang Re 📼](https://ark.zainf.dev/#rewind), dan [Lek Jack 🛠️](https://ark.zainf.dev/#wheeljack) — 20 Desember 2026*
