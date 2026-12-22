@@ -62,10 +62,11 @@ export const developmentTools: Tool[] = [
 
 export const aiSubscriptions: Tool[] = [
   {
-    slug: "claude-teams",
-    title: "Claude Teams — company-paid",
+    slug: "claude-pro",
+    title: "Claude Pro",
     href: "https://claude.com/pricing",
-    description: "My company provides and pays for this Claude Teams subscription for work.",
+    description:
+      "I use Opus 5.5 for adversarial reviews and to produce alternative front-end designs.",
   },
   {
     slug: "chatgpt-pro",
