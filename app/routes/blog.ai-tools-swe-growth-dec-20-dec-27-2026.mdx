@@ -1,0 +1,93 @@
+---
+meta:
+  - title: "Token Habis, Ukuran Produktif Belum Jelas — AI Tools Digest #48"
+  - name: description
+    content: "Interview soal token, router cepat, dan harness yang cocok buat kerja beneran. Rangkuman dari grup AI Tools SWE GROWTH, 20-27 Desember 2026."
+  - lang: id
+  - author: Zain Fathoni
+  - date: "2026-12-27"
+---
+
+import { PostHeader } from "~/components/PostHeader";
+
+export const meta = () => attributes.meta;
+
+<PostHeader {...attributes} />
+
+# Token Habis, Ukuran Produktif Belum Jelas — AI Tools Digest #48
+
+Ditanya habis token berapa waktu interview. Ini pengalaman Mas Alfan minggu ini, dan saya rasa lebih menarik daripada daftar model baru yang lewat di grup kita. Dia pakai AI buat kerja, tapi menghitung konsumsi token bukan kebiasaannya. Lalu muncul pertanyaan yang belum dapat angka jawaban: pemakaian yang bagus itu seberapa banyak?
+
+Obrolan 20–27 Desember di AI Tools SWE GROWTH banyak berputar di situ: biaya, kecepatan, dan cara memilih harness. Sementara tawaran kuota liburan bermunculan, kita masih harus memutuskan kerjaan mana yang betul-betul perlu dikerjakan. 😅
+
+## Token masuk interview, tapi standar angkanya mana?
+
+Mas Alfan cerita, *"ditanyain habis token berapa bulan ini"*. Mas Michael melihat pertanyaan itu sebagai cara pewawancara mengecek apakah kandidat memaksimalkan AI. Mas Alfan lalu bertanya, *"jadi yg bagus kisaran berapa angkanya?"* Jawabannya belum ada standar, bahkan dalam percakapan kita sendiri.
+
+Saya bisa memahami keinginan melihat apakah kandidat sudah terbiasa kerja bareng agent. Tapi tagihan besar juga bisa berarti mengulang task yang sama, context yang terus membengkak, atau hasil yang harus dibuang. Tanpa contoh hasil kerja, angka konsumsi mudah sekali salah dibaca.
+
+Kalau saya menyiapkan cerita untuk interview semacam itu, saya akan bawa satu task: kondisi awalnya, bantuan agent di bagian mana, apa yang saya koreksi, dan bagaimana saya mengecek hasilnya. Usage boleh ikut sebagai konteks. Ukuran utamanya tetap perubahan yang selesai dan bisa dipertanggungjawabkan.
+
+## Router cepat bikin penasaran, cache tetap ditanya
+
+[Fireworks AI](https://fireworks.ai/) dan Nexus cukup sering lewat minggu ini. Mas Michael membagikan pengalaman mencoba Nexus auto: menurut dia, task selesai lebih cepat daripada saat memakai satu model dalam percobaannya. Dia juga membedakan Nexus sebagai produk dari nama model yang dipakai di dalamnya.
+
+Mas Zahid tidak langsung berhenti di urusan cepat. Dia menanyakan cache rate, lalu, *"Sama apakah seakurat itu router nya?"* Itu pertanyaan yang berguna. Routing bisa membuat model yang dipakai berubah; kita perlu melihat apakah penghematan waktu tetap terasa setelah biaya dan kualitas hasil dihitung.
+
+Angka cache hit dan harga yang muncul di chat adalah laporan pemakaian peserta, bukan benchmark terkontrol atau daftar harga yang saya jamin masih berlaku. Saya juga belum menyimpulkan router tertentu selalu lebih hemat dari satu model tetap.
+
+Mas Cecep merangkum tarik-ulur anggaran dengan singkat: *"ada harga ada rupa"*. Buat pembaca yang mau membandingkan, pakai task yang sama, catat durasi sampai hasil lolos pemeriksaan, dan hitung biaya seluruh percobaan. TPS tinggi kurang membantu kalau revisinya bikin balik ke titik awal.
+
+## Harness cocok-cocokan, bug tetap harus ketahuan
+
+[Amp Code](https://ampcode.com), [Pi](https://pi.dev/), dan [OpenCode](https://opencode.ai/) muncul sebagai pilihan kerja yang terus dicoba, bukan pemenang mutlak. Mas Naufaldi merasa harness Amp lebih nyaman daripada Capy dalam pengalamannya; keluhannya ke [Capy](https://capy.ai/) adalah waktu menunggu dan loading. Itu perbandingan pengalaman pribadi, bukan pengujian performa menyeluruh.
+
+Mas Agung menanyakan perbedaan Pi dan [Oh My Pi](https://github.com/can1357/oh-my-pi). Penjelasan Mas Michael berkisar pada pilihan fitur siap pakai versus kustomisasi. Mbak Eka membantu menjelaskannya dengan kalimat, *"Opinionated kitchen sink yang tinggal pake."* Buat saya, ini pertimbangan yang dekat dengan kerja harian: mau langsung memakai paket opini pembuatnya, atau meluangkan waktu merakit sendiri?
+
+Lalu Mas Garseta membawa obrolan kembali ke hasil kode: *"tapi anehnya omp ngerjain frontend, sering bgt lupa nutup bracket"*. Mau harness sefleksibel apa pun, kesalahan begitu tetap menghabiskan waktu kalau baru ketahuan belakangan.
+
+Ada jalur evaluasi yang bisa diikuti: [run eval yang dibagikan Mas Riza Fahmi](https://eval.rizafahmi.com/runs/omp-gpt-63-astra-high-20261227-0853/), salah satu tambahan yang dia bagikan minggu ini. Saya tidak menarik ranking dari daftar tautan itu. Lebih berguna membacanya sambil membawa task sendiri, lalu menambah pemeriksaan syntax, build, dan perilaku aplikasi. Harness yang cocok harus tetap memudahkan kita menemukan kesalahan.
+
+## UI bagus ternyata masih perlu bahan dan iterasi
+
+Mas Zahid cerita akhirnya dapat UI dengan animasi dan detail yang dia inginkan. Caranya tidak berhenti di memilih model: dia menyiapkan daftar mood board dan mengulang prosesnya beberapa kali. Ringkasnya, kata Mas Zahid, *"Kemaren di 5 kali. 🙈"*
+
+Ini pengalaman yang saya suka dari obrolan minggu ini karena bisa langsung dipakai. Sebelum minta agent memperbaiki UI, siapkan referensi yang jelas, tentukan elemen yang ingin dipertahankan, lalu evaluasi satu putaran hasilnya. Mengganti seluruh arah setiap giliran bisa membuat kita sibuk tanpa mendekati tampilan yang diinginkan.
+
+Lima iterasi juga bukan target baku. Yang bisa kita tiru adalah bahan masukannya dan kebiasaan mengecek perubahan, bukan jumlah percobaannya.
+
+## ⚡ Quick Hits
+
+- **Akses dari HP:** Mas Zahid membagikan [dokumentasi workflow mobile Antigravity](https://antigravity.google/docs/mobile/workflows/). Mas Agung juga tertarik membuat akses coding agent lewat HP secara in-house. Keduanya memberi alasan untuk memikirkan bagaimana kita memantau task saat jauh dari meja.
+- **Skill pihak ketiga:** Mas Andri mengingatkan soal laporan malware dalam skill yang dibagikan. Saya tidak memverifikasi insiden tertentu dari chat itu; saran praktisnya tetap masuk akal: baca skrip dan izin sebelum memasang skill, terutama yang bisa menjalankan command atau membaca credential.
+- **Kuota liburan:** Banyak tautan promo dan reset lewat, tapi komentar Mas Mei lebih nempel: *"Di hari raya dan holiday ini masih pada pecut AI?"* Tidak semua kuota yang tersedia harus dihabiskan.
+
+Saya ingin akses yang lebih nyaman tanpa otomatis menambah jam kerja. Kalau task sudah selesai, notifikasi agent juga boleh menunggu.
+
+## ✅ Yang Perlu Dicoba Minggu Ini
+
+1. Buka [eval komunitas](https://eval.rizafahmi.com/runs/omp-gpt-63-astra-high-20261227-0853/) dan pilih satu task milik sendiri untuk pembanding. Catat hasil tes, durasi, biaya, dan koreksi manualnya.
+2. Kalau mencoba [Fireworks AI](https://fireworks.ai/), bandingkan satu konfigurasi tetap dengan routing pada task yang sama. Periksa harga dan batas paket saat mencoba; jangan memakai angka chat sebagai kontrak harga.
+3. Coba [Pi](https://pi.dev/) atau [OpenCode](https://opencode.ai/) pada branch kecil yang bisa dibuang. Pastikan build dan tes tetap dijalankan sebelum menilai pengalaman harness-nya.
+4. Kalau akses HP memang diperlukan, baca [workflow mobile Antigravity](https://antigravity.google/docs/mobile/workflows/) dulu dan tentukan kapan agent perlu meminta keputusan manusia.
+
+Pilih satu eksperimen saja kalau waktu liburan terbatas. Catatan satu task yang selesai lebih berguna daripada lima akun baru yang belum sempat dipakai.
+
+## 👥 Kontributor Minggu Ini
+
+- **Mas Alfan:** pengalaman interview yang menanyakan konsumsi token.
+- **Mas Michael:** pengalaman routing Nexus dan pilihan harness.
+- **Mas Zahid:** pertanyaan akurasi router, iterasi UI, dan workflow mobile.
+- **Mas Cecep:** pertimbangan biaya dan kecepatan.
+- **Mas Naufaldi:** perbandingan pengalaman Amp dan Capy.
+- **Mas Agung:** pertanyaan Pi versus Oh My Pi dan rencana akses mobile.
+- **Mbak Eka:** penjelasan paket fitur opinionated.
+- **Mas Garseta:** kesalahan syntax pada hasil frontend.
+- **Mas Riza Fahmi:** tambahan run evaluasi komunitas.
+- **Mas Andri:** pengingat untuk berhati-hati memasang skill.
+- **Mas Mei:** pertanyaan soal batas kerja saat liburan.
+
+Bawa hasil percobaan beserta kekurangannya ke obrolan berikutnya; dari situ kita bisa membandingkan pengalaman dengan lebih adil.
+
+*Ditulis dari dalam grup, bukan dari luar.*
+*Zain Fathoni, dengan bantuan [Bro Pro 🚔](https://ark.zainf.dev/#prowl), [Kang Re 📼](https://ark.zainf.dev/#rewind), dan [Lek Jack 🛠️](https://ark.zainf.dev/#wheeljack) — 27 Desember 2026*

@@ -68,6 +68,7 @@ import * as postAiToolsSweGrowthNov29Dec72026 from "../routes/blog.ai-tools-swe-
 import * as postAiToolsSweGrowthDec7Dec132026 from "../routes/blog.ai-tools-swe-growth-dec-7-dec-13-2026.mdx";
 import * as postAiToolsSweGrowthDec13Dec202026 from "../routes/blog.ai-tools-swe-growth-dec-13-dec-20-2026.mdx";
 import * as postSeGrowthHidupSehatDec7Dec212026 from "../routes/blog.se-growth-hidup-sehat-dec-7-dec-21-2026.mdx";
+import * as postAiToolsSweGrowthDec20Dec272026 from "../routes/blog.ai-tools-swe-growth-dec-20-dec-27-2026.mdx";
 export type MdxAttributes = { meta: MdxMetaEntry[] };
 
 export type MdxModule = {
@@ -202,6 +203,7 @@ function sortPostsByDateDescending(posts: Post[]) {
 
 export const getAllPosts = (limit?: number) => {
   const allPosts = [
+    getPostFromMdxModule(postAiToolsSweGrowthDec20Dec272026),
     getPostFromMdxModule(postSeGrowthHidupSehatDec7Dec212026),
     getPostFromMdxModule(postAiToolsSweGrowthDec13Dec202026),
     getPostFromMdxModule(postAiToolsSweGrowthDec7Dec132026),
